@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+*.log
+# Large intermediate sitemap dumps
+.cache/
+# Keep the delivered CSV, ignore ad-hoc scratch outputs
+output/*.tmp
+output/*.partial

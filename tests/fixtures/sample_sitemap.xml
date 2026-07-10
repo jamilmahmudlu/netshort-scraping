@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+    <url>
+        <loc>https://netshort.com/episode/test-series-1234567890123456</loc>
+        <changefreq>daily</changefreq>
+        <video:video>
+            <video:thumbnail_loc>https://cover.example/abc.webp</video:thumbnail_loc>
+            <video:title>Test Series</video:title>
+            <video:description>A test description, with a comma.</video:description>
+            <video:tag>All Ages</video:tag>
+            <video:tag>Revenge</video:tag>
+            <video:tag>Modern Romance</video:tag>
+        </video:video>
+    </url>
+    <url>
+        <loc>https://netshort.com/episode/test-series-1234567890123456-ep-2</loc>
+        <video:video>
+            <video:title>Test Series</video:title>
+        </video:video>
+    </url>
+    <url>
+        <loc>https://netshort.com/episode/another-one-9876543210987654</loc>
+        <video:video>
+            <video:thumbnail_loc>https://cover.example/def.webp</video:thumbnail_loc>
+            <video:title>Another One</video:title>
+            <video:description>Second series.</video:description>
+            <video:tag>Young Adult</video:tag>
+            <video:tag>Fantasy</video:tag>
+        </video:video>
+    </url>
+</urlset>

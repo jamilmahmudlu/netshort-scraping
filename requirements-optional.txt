@@ -1,0 +1,13 @@
+# Optional dependencies that upgrade the anti-bot capabilities.
+# The scraper runs without them (graceful degradation), but installing
+# them unlocks stronger evasion.
+
+# TLS/JA3 impersonation of a real Chrome fingerprint. This is the single
+# most effective, lowest-cost defence against Cloudflare's *passive*
+# fingerprinting. Strongly recommended in production.
+curl_cffi>=0.7
+
+# Headless-browser fallback used ONLY to transparently pass Cloudflare
+# "managed" JS challenges (not to solve CAPTCHAs). After install run:
+#   playwright install chromium
+playwright>=1.44
